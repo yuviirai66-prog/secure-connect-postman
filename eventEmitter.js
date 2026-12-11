@@ -14,15 +14,15 @@ eventEmitter.on("userLogin", (username) => {
 });
 
 // Create and emit events
-eventEmitter.emit("userRegistered", "Divya");
+eventEmitter.emit("userRegistered", "Yuvraj");
 
-eventEmitter.emit("userLogin", "Divya");
+eventEmitter.emit("userLogin", "Yuvraj");
 
 // One-time event listener
 eventEmitter.once("logout", (username) => {
     console.log(`${username} logged out successfully!`);
 });
 
-eventEmitter.emit("logout", "Divya");
+eventEmitter.emit("logout", "Yuvraj");
 
 console.log("EventEmitter execution completed!");
